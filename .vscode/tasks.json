@@ -1,0 +1,21 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Wisata Candi in Chrome",
+			"type": "shell",
+			"command": "flutter",
+			"args": [
+				"run",
+				"-d",
+				"chrome",
+				"--web-hostname",
+				"localhost",
+				"--web-port",
+				"8080"
+			],
+			"isBackground": true,
+			"group": "build"
+		}
+	]
+}
